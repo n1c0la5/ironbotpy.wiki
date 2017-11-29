@@ -1,0 +1,12 @@
+Welcome to the ironbotpy wiki!
+
+The first upload is just a quick test to make sure that you can communicate with the ironbot over bluetooth LE.
+
+Requirements:
+* an Ironbot!
+* python
+* pexpect (install using: pip install pexpect)
+
+When you're connected the small internal led goes from red to blue.
+
+ib1.py switches the front led to white, after a second to red, after another second to green and finally to black after yet another second.
