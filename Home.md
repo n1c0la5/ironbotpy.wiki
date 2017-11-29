@@ -3,8 +3,8 @@ Welcome to the ironbotpy wiki!
 The first upload is just a quick test to make sure that you can communicate with the ironbot over bluetooth LE.
 
 Requirements:
-* an Ironbot!
-* python
+* an Ironbot! (get more information and buy them htts://www.ironbot.net)
+* python2.x
 * pexpect (install using: pip install pexpect)
 
 When you're connected the small internal led goes from red to blue.
