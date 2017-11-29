@@ -6,6 +6,9 @@ Requirements:
 * an Ironbot! (get more information and buy them http://www.ironbot.net)
 * python2.x
 * pexpect (install using: pip install pexpect)
+* gatttool
+* hcitool
+* and of course linux
 
 When you're connected the small internal led goes from red to blue.
 
