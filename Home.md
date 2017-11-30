@@ -1,4 +1,4 @@
-Welcome to the ironbotpy wiki!
+Welcome to the ironbotpy wiki!![](http://www.ironbot.net/img/innovation.png)
 
 The first upload is just a quick test to make sure that you can communicate with the ironbot over bluetooth LE.
 
